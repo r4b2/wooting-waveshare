@@ -2,6 +2,8 @@
 
 A 3D-printable mount that puts a [Waveshare 11.9" HDMI LCD](https://www.waveshare.com/11.9inch-HDMI-LCD.htm) (320×1480) behind a **Wooting 80HE**, with a Raspberry Pi 4 on the back of the display. The stands clip into the keyboard's foot slots instead of the silicone feet, so you don't need tools, screws or glue on the keyboard.
 
+![Render: the mount on a white Wooting 80HE](images/render.jpg)
+
 ![Assembly, front](images/assembly_front.png)
 ![Assembly, back](images/assembly_back.png)
 
